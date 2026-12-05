@@ -21,5 +21,5 @@ My world revolves around Python, DevOps, and Meshtastic.
 | [Text to Gif](https://github.com/PttCodingMan/text_to_slack_gif) | A script that converts text into GIF format. |
 | [You guys post too much](https://codingman.cc/you-guys-post-too-many/) | Finds people who have posted too much in the past day — even if they delete the posts. |
 | [uPtt](https://uptt.cc/) | Open source PTT Messenger. |
-| [JustWiki](https://github.com/PttCodingMan/JustWiki) | Lightweight self-hosted wiki for small teams — Markdown-first, single SQLite file, no external dependencies. |
+| [JustWiki](https://justwiki.cc/) | Lightweight self-hosted wiki for small teams — Markdown-first, single SQLite file, no external dependencies. |
 | [TriangularNim](https://codingman.cc/TriangularNim/) | A Python implementation of the classic combinatorial game "Triangular Nim", with an AI opponent that computes the optimal move. |
