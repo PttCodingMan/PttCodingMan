@@ -16,10 +16,9 @@ My world revolves around Python, DevOps, and Meshtastic.
 
 | Project | Description |
 | --- | --- |
+| [JustWiki](https://justwiki.cc/) | Lightweight self-hosted wiki for small teams — Markdown-first, single SQLite file, no external dependencies. |
 | [PyPtt](https://github.com/PyPtt/PyPtt) | The most popular PTT library. |
 | [PTT MCP server](https://github.com/PyPtt/ptt_mcp_server) | The MCP server for PTT. |
-| [Text to Gif](https://github.com/PttCodingMan/text_to_slack_gif) | A script that converts text into GIF format. |
-| [You guys post too much](https://codingman.cc/you-guys-post-too-many/) | Finds people who have posted too much in the past day — even if they delete the posts. |
+| [Text to Gif](https://github.com/PttCodingMan/text_to_slack_gif) | A script that converts text into GIF format. [Try it in your browser](https://codingman.cc/text_to_slack_gif/). |
 | [uPtt](https://uptt.cc/) | Open source PTT Messenger. |
-| [JustWiki](https://justwiki.cc/) | Lightweight self-hosted wiki for small teams — Markdown-first, single SQLite file, no external dependencies. |
-| [TriangularNim](https://codingman.cc/TriangularNim/) | A Python implementation of the classic combinatorial game "Triangular Nim", with an AI opponent that computes the optimal move. |
+| [TriangularNim](https://github.com/PttCodingMan/TriangularNim) | A Python implementation of the classic combinatorial game "Triangular Nim", with an AI opponent that computes the optimal move. [Play it in your browser](https://codingman.cc/TriangularNim/). |
