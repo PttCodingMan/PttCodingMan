@@ -22,3 +22,5 @@ My world revolves around Python, DevOps, and Meshtastic.
 | [Text to Gif](https://codingman.cc/text_to_slack_gif/) | A script that converts text into GIF format. |
 | [uPtt](https://uptt.cc/) | Open source PTT Messenger. |
 | [TriangularNim](https://codingman.cc/TriangularNim/) | A Python implementation of the classic combinatorial game "Triangular Nim", with an AI opponent that computes the optimal move. |
+| [TimeLab](https://codingman.cc/timelab/) | A lab of clocks that each tell the time in a completely different way: arcade, flip clock, construction site, zen garden. New clocks welcome via PR. |
+| [Library of Babel (Traditional Chinese)](https://codingman.cc/library-of-babel-zh-tw/) | A Traditional Chinese take on Borges' Library of Babel: every Big5 character, 400 per page, so every possible page of your life is already on a shelf somewhere. |
