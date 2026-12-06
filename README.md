@@ -19,6 +19,6 @@ My world revolves around Python, DevOps, and Meshtastic.
 | [JustWiki](https://justwiki.cc/) | Lightweight self-hosted wiki for small teams — Markdown-first, single SQLite file, no external dependencies. |
 | [PyPtt](https://pyptt.cc/) | The most popular PTT library. |
 | [PTT MCP server](https://github.com/PyPtt/ptt_mcp_server) | The MCP server for PTT. |
-| [Text to Gif](https://github.com/PttCodingMan/text_to_slack_gif) | A script that converts text into GIF format. [Try it in your browser](https://codingman.cc/text_to_slack_gif/). |
+| [Text to Gif](https://codingman.cc/text_to_slack_gif/) | A script that converts text into GIF format. |
 | [uPtt](https://uptt.cc/) | Open source PTT Messenger. |
-| [TriangularNim](https://github.com/PttCodingMan/TriangularNim) | A Python implementation of the classic combinatorial game "Triangular Nim", with an AI opponent that computes the optimal move. [Play it in your browser](https://codingman.cc/TriangularNim/). |
+| [TriangularNim](https://codingman.cc/TriangularNim/) | A Python implementation of the classic combinatorial game "Triangular Nim", with an AI opponent that computes the optimal move. |
