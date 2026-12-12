@@ -16,7 +16,7 @@ My world revolves around Python, DevOps, and Meshtastic.
 
 | Project | Description |
 | --- | --- |
-| [JustWiki](https://justwiki.cc/) | Lightweight self-hosted wiki for small teams — Markdown-first, single SQLite file, no external dependencies. |
+| [JustWiki](https://justwiki.cc/) | Tech docs can be warm, too. A lightweight, self-hosted wiki for small teams — Markdown-first, one SQLite file. |
 | [PyPtt](https://pyptt.cc/) | The most popular PTT library. |
 | [PTT MCP server](https://github.com/PyPtt/ptt_mcp_server) | The MCP server for PTT. |
 | [Text to Gif](https://codingman.cc/text_to_slack_gif/) | A script that converts text into GIF format. |
