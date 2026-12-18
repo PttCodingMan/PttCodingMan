@@ -1,7 +1,9 @@
 ### About Me
-I'm a Software Engineer from Taiwan with a deep passion for building
-scalable systems and developer-friendly tools.
-My world revolves around Python, DevOps, and Meshtastic.
+I'm a software engineer in Taiwan. Right now I'm building
+[Plyline](https://github.com/plyline-flow/Plyline), which lets several AI agents
+develop in one repo at once while you review a single combined version, and
+[JustWiki](https://justwiki.cc/), a self-hosted wiki that keeps everything in one SQLite file.
+Outside those I write Python and DevOps tools and tinker with Meshtastic.
 
 ### Latest Articles
 <!-- BLOG-POST-LIST:START -->
@@ -18,7 +20,8 @@ My world revolves around Python, DevOps, and Meshtastic.
 | --- | --- |
 | [Plyline](https://github.com/plyline-flow/Plyline) | A collaboration flow for several agents developing in the same repo at once. |
 | [JustWiki](https://justwiki.cc/) | Tech docs can be warm, too. A lightweight, self-hosted wiki for small teams — Markdown-first, one SQLite file. |
-| [PyPtt](https://pyptt.cc/) / [PTT MCP server](https://github.com/PyPtt/ptt_mcp_server) | The most popular PTT libray and its MCP server. |
+| [PyPtt](https://pyptt.cc/) / [PTT MCP server](https://github.com/PyPtt/ptt_mcp_server) | The most popular PTT library and its MCP server. |
+| [TSMC Resume Matcher](https://github.com/PttCodingMan/tsmc-resume-matcher) | A Claude Code skill that scores your resume against TSMC job postings, or any job URL, and lists your strengths, gaps and what to improve. |
 | [Text to Gif](https://codingman.cc/text_to_slack_gif/) | A script that converts text into GIF format. |
 | [TriangularNim](https://codingman.cc/TriangularNim/) | A Python implementation of the classic combinatorial game "Triangular Nim", with an AI opponent that computes the optimal move. |
 | [TimeLab](https://codingman.cc/timelab/) | A lab of clocks that each tell the time in a completely different way: arcade, flip clock, construction site, zen garden. New clocks welcome via PR. |
