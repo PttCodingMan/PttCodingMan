@@ -7,7 +7,7 @@ Outside those I write Python and DevOps tools and tinker with Meshtastic.
 
 ### Latest Articles
 <!-- BLOG-POST-LIST:START -->
-- [Plyline：五個 agent 同時開發，你只要審一次](https://codingman.cc/plyline-intro)
+- [Plyline：好幾個 AI agent 同時開發，不會互相弄壞程式碼](https://codingman.cc/plyline-intro)
 - [收到，繼續](https://codingman.cc/received-continue)
 - [如何利用 Cloudflare WARP 解決 GitHub 下載太慢的問題](https://codingman.cc/how-to-use-cloudflare-warp-for-github)
 - [如何讓 Agent 玩仙劍奇俠傳](https://codingman.cc/pal-agent-setup)
